@@ -7,7 +7,7 @@
 - HV02 = Core versio
 - Molempien koneitten pääkäyttö salasanaksi asetettiin: Q2werty
 
-HV01
+## HV01
 - Asennettiin Virtual ware tools
 - Vaihdettiin koneen Nimi uusi nimi HV01 
 - Vaihdettiin verkko-osoitteet seuraaviksi:
@@ -22,8 +22,18 @@ HV01
 - Tarkistettiin ja asennettiin päivitykset
 - Laitettiin IE enchanced security Configuration pois päältä
 
-HV02
--
+## HV02
+- Asennettiin VM tools. (D:/setup.exe)
+- Ajettiin komento config cmd
+- Vaihdettiin verkko asetukset ja nimi seuraavaksi:
+  Nimi: HV02
+  IP: 192.168.196.20
+  Subnet mask: 255.255.255.0
+  Default gateway: 192.168.196.2
+  DNS: 192.168.196.10
+- Liitettiin kone domainiin firma.intra
+-Tarkistettiin päivitykset ja asennettiin ne
+
 
  
 
