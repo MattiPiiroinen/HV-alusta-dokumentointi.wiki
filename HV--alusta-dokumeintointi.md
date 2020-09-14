@@ -32,7 +32,7 @@
   Default gateway: 192.168.196.2
   DNS: 192.168.196.10
 - Liitettiin kone domainiin firma.intra
--Tarkistettiin päivitykset ja asennettiin ne
+- Tarkistettiin päivitykset ja asennettiin ne
 
 
  
