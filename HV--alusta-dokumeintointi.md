@@ -24,7 +24,7 @@
 
 ## HV02
 - Asennettiin VM tools. (D:/setup.exe)
-- Ajettiin komento config cmd
+- Ajettiin komento `sconfig cmd`
 - Vaihdettiin verkko asetukset ja nimi seuraavaksi:
   Nimi: HV02
   IP: 192.168.196.20
